@@ -11,7 +11,7 @@ counter = 0
 for x , y, z in os.walk(base_path):
 
     for file in z:
-        # counter = counter + 1
+        counter = counter + 1
         path = f'{x}/{file}'
         try:
             os.remove(path)
